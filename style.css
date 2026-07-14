@@ -1,0 +1,275 @@
+@font-face {
+    font-family: Product Sans;
+    src: url(Fonts/Product\ Sans\ Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Product Sans;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    scroll-behavior: smooth; /* Faz a rolagem do link interno ser suave e elegante */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#main {
+    width: 100%;
+    height: 100vh;
+    background: orangered;
+}
+
+.nav-container {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    z-index: 99;    
+}
+
+.nav-container a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-menu{
+    display: flex;
+    gap: 50px;
+}
+
+.nav-container img {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+/* ESTILIZANDO A HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(255, 149, 0), rgb(255, 94, 0));
+}
+
+.hero h1 {
+    font-size: 25vw;
+    color: white;
+}
+
+#fanta {
+    position: absolute;
+    width: 40%;
+    z-index: 2;
+}
+
+#laranja-cortada {
+    position: absolute;
+    width: 15%;
+    top: 10%;
+    left: 32%;
+    z-index: 2;
+}
+
+#laranja {
+    position: absolute;
+    width: 20%;
+    top: 55%;
+    right: 30%;
+    z-index: 3;
+}
+
+#folha {
+    position: absolute;
+    width: 18%;
+    top: 10%;
+    left: 0%;
+    transform: rotate(60deg);
+}
+
+#folha2 {
+    position: absolute;
+    width: 12%;
+    top: 70%;
+    left: 80%;
+    transform: rotate(-90deg);
+}
+
+#folha3 {
+    position: absolute;
+    width: 20%;
+    top: 10%;
+    right: 0%;
+}
+
+/* ESTILZANDO A SEGUNDA SESSÃO */
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #4d231c;
+}
+
+.left-side, 
+.right-side {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+}
+
+.left-side svg {
+    margin-top: 50vh;
+    width: 90%; 
+    transform: rotateX(50deg);
+}
+
+.right-side h2 {
+    color: #fff;
+    font-size: 5vw;
+    margin-top: 0; /*50vh;*/
+}
+
+.right-side p {
+    color: #fff;
+    font-size: 1vw;
+    width: 80%;
+}
+
+/*ESTILIZANDO A TERCEIRA SESSÃO */
+
+.three {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 5vh;
+    background: linear-gradient(150deg, rgb(255, 149, 0), rgb(255, 94, 0));
+}
+
+.card {
+    position: relative;
+    display: flex;
+    background: white;
+    align-items: center;
+    width: 25vw;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vh;
+    height: 70vh;
+    margin-top: 10vh;
+    border-radius: 20px;
+}
+
+.card h3 {
+    margin-top: 40vh;
+    font-size: 3vw;
+    color: #000;
+}
+
+.card button {
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(255, 149, 0);
+    color: #fff;
+    padding: 1vw 2vw;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+.card button:hover {
+    background-color: rgb(204, 119, 0); /* Escurece um pouco o laranja */
+    transform: scale(1.05); /* Dá um leve zoom no botão */
+    box-shadow: 0px 5px 15px rgba(255, 149, 0, 0.4); /* Adiciona uma sombra laranja brilhante */
+}
+
+#cocacola {
+    position: absolute;
+    top: -16%;  /*-15% */
+    width: 115%; /*60% */
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+#pepsi {
+    position: absolute;
+    top: -17%;   /*-15% */
+    width: 120%; /*85% */
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.lemon {
+    position: absolute;
+    top: -32%; /*-30%*/
+    left: 50%;
+    width: 25vw;
+    transform: translate(-50%, 0);
+} 
+
+#main {
+    width: 100%;
+    height: auto; 
+    overflow: hidden; /* Isso aqui é o que segura o GSAP */
+    background: orangered;
+}
+.rodape-linha-unica {
+    background: #000;
+    display: flex;
+    justify-content: space-between; /* Links na esquerda, textos na direita */
+    align-items: center;
+    padding: 20px 5%; /* Menos altura para ficar fino e elegante */
+    border-top: 1px solid #222;
+}
+
+.rodape-links {
+    display: flex;
+    gap: 30px; /* Espaço entre os links */
+}
+
+.rodape-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase; /* Deixa as letras maiúsculas para um ar mais premium */
+    letter-spacing: 1px; /* Dá um espacinho entre as letras */
+    transition: color 0.3s;
+}
+
+.rodape-links a:hover {
+    color: rgb(255, 149, 0); /* O laranjão da Fanta no hover */
+}
+
+.rodape-textos p {
+    margin: 0;
+    font-size: 14px;
+    color: #777; /* Um cinza mais escuro para não chamar mais atenção que os links */
+}
+
+/* No celular, se a tela for muito pequena, ele ajusta com cuidado para não quebrar feio */
+@media (max-width: 600px) {
+    .rodape-linha-unica {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+}
